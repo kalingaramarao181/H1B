@@ -1,0 +1,103 @@
+.interviews-container {
+  padding: 30px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.interviews-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+  padding: 8px 12px;
+  margin-left: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.interviews-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.interviews-table th {
+  background: #0f172a;
+  color: white;
+  padding: 12px;
+}
+
+.interviews-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.interviews-table tr:hover {
+  background: #f1f5f9;
+  transition: 0.3s;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.scheduled {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status.accepted {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status.completed {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.action {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.action.view {
+  background: #3b82f6;
+  color: white;
+}
+
+.action.delete {
+  background: #ef4444;
+  color: white;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .interviews-header {
+    flex-direction: column;
+  }
+
+  .filters input,
+  .filters select {
+    margin: 5px 0;
+  }
+}

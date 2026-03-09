@@ -1,0 +1,30 @@
+.process {
+  text-align: center;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.process-card {
+  padding: 25px;
+  border-radius: 15px;
+  background: #f5f9ff;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.process-card:hover {
+  transform: translateY(-10px);
+  background: #e6f0ff;
+}
+
+.step-number {
+  font-size: 28px;
+  font-weight: bold;
+  color: #0a66c2;
+  margin-bottom: 10px;
+}

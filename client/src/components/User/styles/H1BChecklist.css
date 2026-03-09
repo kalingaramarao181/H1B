@@ -1,0 +1,28 @@
+.checklist-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+.checklist-card:hover {
+  transform: translateY(-6px);
+}
+
+.check-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.done {
+  color: #1cc88a;
+  font-size: 13px;
+}
+
+.pending {
+  color: #e74a3b;
+  font-size: 13px;
+}

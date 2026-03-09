@@ -1,0 +1,26 @@
+.jobs-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+.jobs-card:hover {
+  transform: translateY(-6px);
+}
+
+.job-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.status-badge {
+  background: #e0ecff;
+  color: #4e73df;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}

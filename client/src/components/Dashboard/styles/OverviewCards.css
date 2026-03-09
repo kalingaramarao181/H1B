@@ -1,0 +1,41 @@
+.overview-container {
+  background: white;
+  margin-top: -60px;
+  padding: 30px;
+  border-radius: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  /* gap: 25px; */
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+  position: relative;
+  z-index: 10;
+}
+
+.overview-card {
+  background: #f8f9fc;
+  padding: 20px;
+  border-radius: 18px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.overview-card:hover {
+  transform: translateY(-8px);
+  background: #eef2ff;
+}
+
+.overview-icon {
+  font-size: 28px;
+  color: #4e73df;
+  margin-bottom: 10px;
+}
+
+.overview-card h4 {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.overview-card p {
+  font-size: 13px;
+  color: #666;
+}

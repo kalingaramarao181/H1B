@@ -1,0 +1,109 @@
+.apply-form-container {
+  width: 100%;
+  max-width: 450px;
+  margin: auto;
+  animation: fadeInForm 0.4s ease-in-out;
+}
+
+.apply-form-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #0a66c2;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.form-group input {
+  width: 95%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+.form-group input:focus {
+  border-color: #0a66c2;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(10, 102, 194, 0.2);
+}
+
+.drag-drop-area {
+  border: 2px dashed #0a66c2;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 20px;
+  background: #f8fbff;
+}
+
+.drag-drop-area.active {
+  background: #e6f0ff;
+  border-color: #004182;
+}
+
+.drag-drop-area p {
+  color: #555;
+  font-size: 14px;
+}
+
+.file-preview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.remove-file {
+  background: none;
+  border: none;
+  color: red;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.apply-submit-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #0a66c2, #004182);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.apply-submit-btn:hover {
+  transform: scale(1.03);
+  background: linear-gradient(135deg, #004182, #002c5c);
+}
+
+@keyframes fadeInForm {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .apply-form-container {
+    max-width: 100%;
+  }
+}

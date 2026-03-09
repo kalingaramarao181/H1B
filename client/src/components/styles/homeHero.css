@@ -1,0 +1,234 @@
+.h-hero {
+  position: relative;
+  background: linear-gradient(135deg, #0a66c2, #004182);
+  color: white;
+  padding: 120px 20px;
+  overflow: hidden;
+}
+
+/* container */
+
+.h-hero-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* LEFT CONTENT */
+
+.h-hero-left {
+  flex: 1;
+  animation: fadeUp 1s ease;
+}
+
+.h-hero-left h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.h-hero-left span {
+  color: #ffd166;
+}
+
+.h-hero-left p {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 520px;
+}
+
+/* BUTTONS */
+
+.h-hero-buttons {
+  margin-top: 30px;
+}
+
+.h-primary-btn,
+.h-secondary-btn {
+  padding: 14px 28px;
+  border-radius: 8px;
+  margin-right: 15px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.h-primary-btn {
+  background: white;
+  color: #0a66c2;
+}
+
+.h-primary-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.h-secondary-btn {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.h-secondary-btn:hover {
+  background: white;
+  color: #0a66c2;
+}
+
+/* HERO STATS */
+
+.h-hero-stats {
+  display: flex;
+  margin-top: 40px;
+  gap: 40px;
+}
+
+.h-hero-stats h3 {
+  font-size: 24px;
+}
+
+.h-hero-stats p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* RIGHT SIDE */
+
+.h-hero-right {
+  flex: 1;
+  position: relative;
+}
+
+/* JOB CARDS */
+
+.h-job-card {
+  position: absolute;
+  background: white;
+  color: #333;
+  padding: 18px 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 220px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  animation: float 4s ease-in-out infinite;
+}
+
+.h-job-card h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.h-job-card p {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.h-job-icon {
+  font-size: 22px;
+  color: #0a66c2;
+}
+
+/* CARD POSITIONS */
+
+.h-card1 {
+  top: 20px;
+  right: 50px;
+}
+
+.h-card2 {
+  top: 140px;
+  right: 0px;
+  animation-delay: 1s;
+}
+
+.h-card3 {
+  top: 260px;
+  right: 70px;
+  animation-delay: 2s;
+}
+
+/* FLOAT ANIMATION */
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+/* TEXT FADE */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* BACKGROUND SHAPES */
+
+.h-hero-bg-shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.15;
+}
+
+.h-shape1 {
+  width: 300px;
+  height: 300px;
+  background: white;
+  top: -100px;
+  left: -100px;
+}
+
+.h-shape2 {
+  width: 200px;
+  height: 200px;
+  background: #ffd166;
+  bottom: -80px;
+  right: -50px;
+}
+
+.h-shape3 {
+  width: 150px;
+  height: 150px;
+  background: white;
+  top: 200px;
+  left: 200px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+.h-hero-container {
+  flex-direction: column;
+  text-align: center;
+}
+
+.h-hero-right {
+  margin-top: 60px;
+}
+
+.h-job-card {
+  position: relative;
+  margin: 10px auto;
+}
+
+.h-hero-stats {
+  justify-content: center;
+}
+
+.h-hero-left h1 {
+  font-size: 34px;
+}
+
+}

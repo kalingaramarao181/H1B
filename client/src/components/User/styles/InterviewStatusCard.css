@@ -1,0 +1,27 @@
+.interview-status-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.interview-status-card:hover {
+  transform: translateY(-6px);
+}
+
+.dashboard-btn {
+  margin-top: 12px;
+  background: linear-gradient(135deg, #4e73df, #2e59d9);
+  border: none;
+  padding: 10px 18px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dashboard-btn:hover {
+  transform: translateY(-3px);
+}

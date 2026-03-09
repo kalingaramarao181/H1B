@@ -1,0 +1,9 @@
+.cta {
+  background: linear-gradient(135deg, #0a66c2, #004182);
+  color: white;
+  text-align: center;
+}
+
+.cta button {
+  margin-top: 20px;
+}
